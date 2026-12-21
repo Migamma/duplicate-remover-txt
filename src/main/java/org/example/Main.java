@@ -2,6 +2,8 @@ package org.example;
 
 import org.example.duplicate.DuplicateFinder;
 import org.example.parser.ParserTxt;
+import org.example.writer.NewFile;
+
 import java.util.Set;
 
 public class Main {
@@ -22,5 +24,9 @@ public class Main {
             res += "\n" + value;
         }
         System.out.println(res);
+
+        NewFile out = new NewFile(args[1]);
+        out.writeNewFile(data);
     }
+
 }
