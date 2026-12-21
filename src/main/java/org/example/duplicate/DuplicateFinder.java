@@ -1,17 +1,18 @@
 package org.example.duplicate;
 
-import java.util.ArrayList;
-import java.util.HashSet;
+
+import java.util.LinkedHashSet;
+import java.util.List;
 import java.util.Set;
 
 public class DuplicateFinder {
-    ArrayList<String> rawData;
-    public DuplicateFinder(ArrayList<String> data) {
+    private final List<String> rawData;
+    public DuplicateFinder(List<String> data) {
         this.rawData = data;
     }
 
     public Set<String> antiduplicate() {
-        Set<String> result = new HashSet<>();
+        Set<String> result = new LinkedHashSet<>();
         for (int i = 0; i < rawData.size(); i++){
             result.add(rawData.get(i));
         }
